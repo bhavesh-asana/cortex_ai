@@ -1,0 +1,132 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Django
+*.log
+*.pot
+*.pyc
+*.pyo
+*.db
+*.sqlite3
+media/
+staticfiles/
+
+# Environment
+.env
+.env.*
+*.env
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Virtualenv
+venv/
+.venv/
+ENV/
+.env/
+
+# Migrations
+**/migrations/*
+!**/migrations/__init__.py
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# Test and debug
+.tox/
+.pytest_cache/
+
+# Node
+node_modules/
+
+# Other
+*.swp
+*.swo
+
+# Backup files
+*~
+*.bak
+
+# MySQL
+*.sql
+
+# Postgres
+*.psql
+*.pgsql
+
+# IDEs
+.idea/
+*.iml
+
+# System files
+Thumbs.db
+
+# Build
+build/
+dist/
+
+# Egg
+*.egg-info/
+.eggs/
+
+# Pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Wheel
+*.whl
+
+# Sphinx docs
+docs/_build/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# dotenv
+.envrc
+
+# Local settings
+local_settings.py
+
+# Database
+*.db
+*.sqlite3
+
+# Media
+media/
+
+# Static
+static/
+staticfiles/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Gunicorn
+*.pid
